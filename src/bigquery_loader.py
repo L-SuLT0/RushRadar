@@ -10,7 +10,7 @@ TABLAS_A_EXPORTAR = [
     "mart_store_shift",
     "mart_store_product",
     "mart_store_product_day",
-    "dim_calendar",   # ajusta si elegiste otras 2 tablas de apoyo
+    "dim_calendar",
     "dim_store_schedule",
 ]
 
